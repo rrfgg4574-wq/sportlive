@@ -1,7 +1,26 @@
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 import 'package:http/http.dart' as http;
+
+/// يعرض الشعار حسب نوعه: SVG أو PNG (أو أي صورة ثانية).
+Widget buildLogoImage(String url, BoxFit fit, Widget fallback) {
+  final path = (Uri.tryParse(url)?.path ?? '').toLowerCase();
+  if (path.endsWith('.svg')) {
+    return SvgPicture.network(
+      url,
+      fit: fit,
+      placeholderBuilder: (_) => fallback,
+      errorBuilder: (_, __, ___) => fallback,
+    );
+  }
+  return Image.network(
+    url,
+    fit: fit,
+    errorBuilder: (_, __, ___) => fallback,
+  );
+}
 
 // ---------------------------------------------------------------- الإعدادات
 
@@ -217,11 +236,7 @@ class MiniLogo extends StatelessWidget {
       ),
       child: channel.logo.isEmpty
           ? fallback
-          : Image.network(
-              channel.logo,
-              fit: BoxFit.contain,
-              errorBuilder: (_, __, ___) => fallback,
-            ),
+          : buildLogoImage(channel.logo, BoxFit.contain, fallback),
     );
   }
 }
@@ -541,9 +556,9 @@ class _ChannelEditorState extends State<ChannelEditor> {
     super.dispose();
   }
 
-  bool _isPng(String url) {
-    final path = Uri.tryParse(url)?.path ?? '';
-    return path.toLowerCase().endsWith('.png');
+  bool _isLogoFile(String url) {
+    final path = (Uri.tryParse(url)?.path ?? '').toLowerCase();
+    return path.endsWith('.png') || path.endsWith('.svg');
   }
 
   void _submit() {
@@ -561,8 +576,8 @@ class _ChannelEditorState extends State<ChannelEditor> {
       setState(() => _message = 'لازم رابط HD أو SD على الأقل');
       return;
     }
-    if (logo.isNotEmpty && !_isPng(logo)) {
-      setState(() => _message = 'الشعار لازم يكون رابط PNG ينتهي بـ .png');
+    if (logo.isNotEmpty && !_isLogoFile(logo)) {
+      setState(() => _message = 'الشعار لازم يكون رابط PNG أو SVG ينتهي بـ .png أو .svg');
       return;
     }
 
