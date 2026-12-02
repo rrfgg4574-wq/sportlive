@@ -1,11 +1,11 @@
 import 'dart:convert';
 
-import 'package:chewie/chewie.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:http/http.dart' as http;
-import 'package:video_player/video_player.dart';
+import 'package:media_kit/media_kit.dart';
+import 'package:media_kit_video/media_kit_video.dart';
 
 /// يعرض الشعار حسب نوعه: SVG أو PNG (أو أي صورة ثانية).
 Widget buildLogoImage(String url, BoxFit fit, Widget fallback) {
@@ -48,7 +48,11 @@ const List<Color> kPalette = [
 
 Color colorFor(String id) => kPalette[id.hashCode.abs() % kPalette.length];
 
-void main() => runApp(const NabdLiveApp());
+void main() {
+  WidgetsFlutterBinding.ensureInitialized();
+  MediaKit.ensureInitialized();
+  runApp(const NabdLiveApp());
+}
 
 // ---------------------------------------------------------------- الموديلات
 
@@ -787,8 +791,8 @@ class PlayerScreen extends StatefulWidget {
 }
 
 class _PlayerScreenState extends State<PlayerScreen> {
-  VideoPlayerController? _video;
-  ChewieController? _chewie;
+  Player? _player;
+  VideoController? _vc;
   String? _error;
   int _selected = 0;
   int _token = 0;
@@ -819,10 +823,9 @@ class _PlayerScreenState extends State<PlayerScreen> {
   }
 
   void _disposePlayer() {
-    _chewie?.dispose();
-    _video?.dispose();
-    _chewie = null;
-    _video = null;
+    _player?.dispose();
+    _player = null;
+    _vc = null;
   }
 
   Future<void> _start() async {
@@ -833,24 +836,16 @@ class _PlayerScreenState extends State<PlayerScreen> {
       return;
     }
     try {
-      final video =
-          VideoPlayerController.networkUrl(Uri.parse(_servers[_selected].url));
-      await video.initialize();
+      final player = Player();
+      final vc = VideoController(player);
+      await player.open(Media(_servers[_selected].url), play: true);
       if (!mounted || token != _token) {
-        video.dispose();
+        player.dispose();
         return;
       }
-      final chewie = ChewieController(
-        videoPlayerController: video,
-        autoPlay: true,
-        isLive: true,
-        showControls: false,
-        errorBuilder: (_, __) =>
-            const Center(child: Text('تعذر تشغيل البث')),
-      );
       setState(() {
-        _video = video;
-        _chewie = chewie;
+        _player = player;
+        _vc = vc;
         _error = null;
       });
     } catch (_) {
@@ -870,17 +865,17 @@ class _PlayerScreenState extends State<PlayerScreen> {
   }
 
   void _togglePlay() {
-    final v = _video;
-    if (v == null) return;
-    v.value.isPlaying ? v.pause() : v.play();
+    final p = _player;
+    if (p == null) return;
+    p.playOrPause();
     setState(() {});
   }
 
   void _toggleMute() {
-    final v = _video;
-    if (v == null) return;
+    final p = _player;
+    if (p == null) return;
     _muted = !_muted;
-    v.setVolume(_muted ? 0 : 1);
+    p.setVolume(_muted ? 0 : 100);
     setState(() {});
   }
 
@@ -898,20 +893,14 @@ class _PlayerScreenState extends State<PlayerScreen> {
         ],
       );
     }
-    final video = _video;
-    final chewie = _chewie;
-    if (video == null || chewie == null) {
+    final vc = _vc;
+    if (vc == null) {
       return const CircularProgressIndicator();
     }
-    return SizedBox.expand(
-      child: FittedBox(
-        fit: _fill ? BoxFit.fill : BoxFit.contain,
-        child: SizedBox(
-          width: video.value.size.width,
-          height: video.value.size.height,
-          child: Chewie(controller: chewie),
-        ),
-      ),
+    return Video(
+      controller: vc,
+      controls: NoVideoControls,
+      fit: _fill ? BoxFit.cover : BoxFit.contain,
     );
   }
 
@@ -926,7 +915,7 @@ class _PlayerScreenState extends State<PlayerScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final playing = _video?.value.isPlaying ?? false;
+    final playing = _player?.state.playing ?? false;
     return Scaffold(
       backgroundColor: Colors.black,
       body: GestureDetector(
