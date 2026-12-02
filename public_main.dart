@@ -3,8 +3,28 @@ import 'dart:convert';
 import 'package:chewie/chewie.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 import 'package:http/http.dart' as http;
 import 'package:video_player/video_player.dart';
+
+/// يعرض الشعار حسب نوعه: SVG أو PNG (أو أي صورة ثانية).
+Widget buildLogoImage(String url, BoxFit fit, Widget fallback) {
+  final path = (Uri.tryParse(url)?.path ?? '').toLowerCase();
+  if (path.endsWith('.svg')) {
+    return SvgPicture.network(
+      url,
+      fit: fit,
+      placeholderBuilder: (_) => fallback,
+      errorBuilder: (_, __, ___) => fallback,
+    );
+  }
+  return Image.network(
+    url,
+    fit: fit,
+    gaplessPlayback: true,
+    errorBuilder: (_, __, ___) => fallback,
+  );
+}
 
 // ---------------------------------------------------------------- الإعدادات
 
@@ -184,12 +204,7 @@ class _ChannelLogoState extends State<ChannelLogo>
       ),
     );
     if (ch.logo.isEmpty) return fallback;
-    return Image.network(
-      ch.logo,
-      fit: widget.fit,
-      gaplessPlayback: true,
-      errorBuilder: (_, __, ___) => fallback,
-    );
+    return buildLogoImage(ch.logo, widget.fit, fallback);
   }
 }
 
