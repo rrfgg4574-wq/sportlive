@@ -426,17 +426,5 @@
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/tracks-v1a1/mono.ts.m3u8"
       }
     ]
-  },
-  {
-    "id": "49",
-    "name": "alkass",
-    "logo": "",
-    "category": "رياضة",
-    "servers": [
-      {
-        "label": "HD",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/tracks-v1a1/2026/12/02/12/35/45-06773.ts?token=Bearer+eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ2ZXIiOjIsImp0aSI6IjBiNWM2NTI1LWFiM2YtNDEyYy04MmYyLTBmZjllOTE1NDUzMiIsInN1YiI6IjAxYTE5YmIyLTM3ZDYtNzMyYy1hYWZhLWNjMzA5NDZlMGUwNyIsInVpZCI6Ijk3ZTY1NmY1MWVmZTdmNDgiLCJhcHBfaWQiOjUsInBsYXRmb3JtIjoiYW5kcm9pZCIsImFwcCI6InZpbmV4LXR2LXN0b3JlIiwiaWF0IjoxNzk2MjE0OTc0LCJleHAiOjE3OTYyMTg1NzQsInN1Yl9zdGF0ZSI6eyJhY3RpdmUiOnRydWUsInRpZXIiOiJzdWJzY3JpYmVkIiwiZXhwaXJlc19hdCI6MTc5NjY2ODA2Miwidm91Y2hlcl9jb2RlIjo1NDU4Mzg4NDMyMjcxLCJ2b2RfYWNjZXNzIjoiYWxsIiwiZXh0cmFfc3RyZWFtcyI6dHJ1ZSwicGFjayI6MTAwfSwidmlkIjo2MjA3NCwiZ2VvIjp7ImlwIjoiMTY5LjIyNC45MC4xNjgiLCJjb3VudHJ5IjoiSVEiLCJhc24iOiJBUzE5OTczOSJ9fQ.EsuRkmc9UJ2nFbUzmOdP__obwKZbthHCKfNuU3ja0VE"
-      }
-    ]
   }
 ]
