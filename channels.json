@@ -464,18 +464,6 @@
     ]
   },
   {
-    "id": "51",
-    "name": "Thmaniya 2",
-    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Thmanyah_Logo.svg/1280px-Thmanyah_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
-    "category": "رياضة",
-    "servers": [
-      {
-        "label": "HD",
-        "url": "http://edge01.cdn.omxx.net/live/ar/sa/thamanya/thamanya_2hevc/index.m3u8"
-      }
-    ]
-  },
-  {
     "id": "54",
     "name": "Starzplay 2",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/6/6a/STARZPLAY_png.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
@@ -484,6 +472,18 @@
       {
         "label": "HD",
         "url": "http://edge01.cdn.omxx.net/live/ar/sa/unit/starzplay_sport_2/tracks-v1a1/mono.ts.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "51",
+    "name": "Thmaniya 2",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Thmanyah_Logo.svg/1280px-Thmanyah_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "category": "رياضة",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://edge01.cdn.omxx.net/live/ar/sa/thamanya/thamanya_2hevc/index.m3u8"
       }
     ]
   },
