@@ -392,18 +392,6 @@
     ]
   },
   {
-    "id": "45",
-    "name": "Shoof 1",
-    "logo": "https://shoof.alkass.net/assets/images/shoof1.png",
-    "category": "Alkass",
-    "servers": [
-      {
-        "label": "HD",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/tracks-v1a1/mono.ts.m3u8"
-      }
-    ]
-  },
-  {
     "id": "49",
     "name": "Alkass 10",
     "logo": "https://imgur.com/zbWYks3.png",
@@ -412,6 +400,18 @@
       {
         "label": "HD",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_10/tracks-v1a1/mono.ts.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "45",
+    "name": "Shoof 1",
+    "logo": "https://shoof.alkass.net/assets/images/shoof1.png",
+    "category": "Alkass",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/tracks-v1a1/mono.ts.m3u8"
       }
     ]
   },
