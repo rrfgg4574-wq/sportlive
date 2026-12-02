@@ -28,18 +28,6 @@
     ]
   },
   {
-    "id": "3",
-    "name": "Alwan Sports 1",
-    "logo": "",
-    "category": "Alwan",
-    "servers": [
-      {
-        "label": "HD",
-        "url": "http://46.34.3.132/live/0000/0000/125.ts"
-      }
-    ]
-  },
-  {
     "id": "4",
     "name": "beIN Sports 1",
     "logo": "",
@@ -52,6 +40,18 @@
       {
         "label": "SD",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_hd/tracks-v1a1/mono.ts.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Alwan Sports 1",
+    "logo": "",
+    "category": "Alwan",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://46.34.3.132/live/0000/0000/125.ts"
       }
     ]
   }
