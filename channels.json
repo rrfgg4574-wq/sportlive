@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "id": "1",
+    "name": "Alkass 1",
+    "logo": "",
+    "category": "Alkass",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8"
+      }
+    ]
+  }
+]
