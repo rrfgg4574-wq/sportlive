@@ -450,5 +450,17 @@
         "url": "http://edge01.cdn.omxx.net/live/ar/sa/thamanya/thamanya_2hevc/index.m3u8"
       }
     ]
+  },
+  {
+    "id": "51",
+    "name": "Thmaniya 2",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Thmanyah_Logo.svg/1280px-Thmanyah_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "category": "رياضة",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://edge01.cdn.omxx.net/live/ar/sa/thamanya/thamanya_2hevc/index.m3u8"
+      }
+    ]
   }
 ]
