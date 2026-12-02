@@ -204,18 +204,6 @@
     ]
   },
   {
-    "id": "31",
-    "name": "beIN Sports Xtra 6",
-    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/BeIN_Sports_XTRA_6_logo.svg/960px-BeIN_Sports_XTRA_6_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
-    "category": "beIN Sports",
-    "servers": [
-      {
-        "label": "HD",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/tracks-v1a1/mono.ts.m3u8"
-      }
-    ]
-  },
-  {
     "id": "32",
     "name": "beIN Sports Xtra 7",
     "logo": "",
@@ -224,6 +212,18 @@
       {
         "label": "HD",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/tracks-v1a1/mono.ts.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "31",
+    "name": "beIN Sports Xtra 6",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/BeIN_Sports_XTRA_6_logo.svg/960px-BeIN_Sports_XTRA_6_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "category": "beIN Sports",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/tracks-v1a1/mono.ts.m3u8"
       }
     ]
   },
