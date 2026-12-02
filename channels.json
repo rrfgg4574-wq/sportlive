@@ -1,17 +1,5 @@
 [
   {
-    "id": "11",
-    "name": "BEIN TOD 8",
-    "logo": "",
-    "category": "BEIN TOD",
-    "servers": [
-      {
-        "label": "HD",
-        "url": "http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1744956&extension=ts"
-      }
-    ]
-  },
-  {
     "id": "12",
     "name": "BEIN TOD 9",
     "logo": "",
