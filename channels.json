@@ -44,18 +44,6 @@
     ]
   },
   {
-    "id": "3",
-    "name": "Alwan Sports 1",
-    "logo": "",
-    "category": "Alwan",
-    "servers": [
-      {
-        "label": "HD",
-        "url": "http://46.34.3.132/live/0000/0000/125.ts"
-      }
-    ]
-  },
-  {
     "id": "5",
     "name": "TOD BEIN EVENT 1",
     "logo": "",
@@ -64,6 +52,18 @@
       {
         "label": "HD",
         "url": "http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1744950&extension=ts"
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Alwan Sports 1",
+    "logo": "",
+    "category": "Alwan",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://46.34.3.132/live/0000/0000/125.ts"
       }
     ]
   }
