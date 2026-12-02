@@ -12,22 +12,6 @@
     ]
   },
   {
-    "id": "1",
-    "name": "Alkass 1",
-    "logo": "",
-    "category": "Alkass",
-    "servers": [
-      {
-        "label": "HD",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8"
-      },
-      {
-        "label": "SD",
-        "url": "https://liveeu-gcps.alkassdigital.net/alkass1-p/main.m3u8?hdnts=exp=1796178317~hmac=ece8819f87c6ffa74bb88080668082914f97929da5878a6e81984867995b9aef"
-      }
-    ]
-  },
-  {
     "id": "3",
     "name": "Alwan Sports 1",
     "logo": "",
@@ -40,6 +24,22 @@
       {
         "label": "SD",
         "url": "https://zoo13.zoomplucky.shop/tlatash/qvfdiiwjynkf/index.html"
+      }
+    ]
+  },
+  {
+    "id": "1",
+    "name": "Alkass 1",
+    "logo": "",
+    "category": "Alkass",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8"
+      },
+      {
+        "label": "SD",
+        "url": "https://liveeu-gcps.alkassdigital.net/alkass1-p/main.m3u8?hdnts=exp=1796178317~hmac=ece8819f87c6ffa74bb88080668082914f97929da5878a6e81984867995b9aef"
       }
     ]
   }
