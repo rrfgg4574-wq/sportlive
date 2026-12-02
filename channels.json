@@ -368,18 +368,6 @@
     ]
   },
   {
-    "id": "46",
-    "name": "Alkass 9",
-    "logo": "https://alkass.net/assets/images/alkass9.png",
-    "category": "Alkass",
-    "servers": [
-      {
-        "label": "HD",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_9/tracks-v1a1/mono.ts.m3u8"
-      }
-    ]
-  },
-  {
     "id": "44",
     "name": "Alkass 8",
     "logo": "https://www.cne-eg.com/uploads/logos/2018314333716.png?utm_source=chatgpt.com",
@@ -388,6 +376,18 @@
       {
         "label": "HD",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_8/tracks-v1a1/mono.ts.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "46",
+    "name": "Alkass 9",
+    "logo": "https://alkass.net/assets/images/alkass9.png",
+    "category": "Alkass",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_9/tracks-v1a1/mono.ts.m3u8"
       }
     ]
   },
