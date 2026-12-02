@@ -70,5 +70,17 @@
         "url": "http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1744954&extension=ts"
       }
     ]
+  },
+  {
+    "id": "10",
+    "name": "BEIN TOD 7",
+    "logo": "",
+    "category": "BEIN TOD",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1744955&extension=ts"
+      }
+    ]
   }
 ]
