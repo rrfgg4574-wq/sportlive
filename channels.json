@@ -428,18 +428,6 @@
     ]
   },
   {
-    "id": "50",
-    "name": "Thmaniya 1",
-    "logo": "https://imgur.com/a/5j5OxWl.png",
-    "category": "رياضة",
-    "servers": [
-      {
-        "label": "HD",
-        "url": "http://edge01.cdn.omxx.net/live/ar/sa/thamanya/thamanya_2hevc/index.m3u8"
-      }
-    ]
-  },
-  {
     "id": "48",
     "name": "Shoof 3",
     "logo": "https://shoof.alkass.net/assets/images/shoof3.png",
@@ -448,6 +436,18 @@
       {
         "label": "HD",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/tracks-v1a1/mono.ts.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "50",
+    "name": "Thmaniya 1",
+    "logo": "https://imgur.com/a/5j5OxWl.png",
+    "category": "رياضة",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://edge01.cdn.omxx.net/live/ar/sa/thamanya/thamanya_2hevc/index.m3u8"
       }
     ]
   }
