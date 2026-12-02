@@ -512,18 +512,6 @@
     ]
   },
   {
-    "id": "56",
-    "name": "AD Sports 2",
-    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Abu_Dhabi_Sports_logo_2023.svg/1280px-Abu_Dhabi_Sports_logo_2023.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
-    "category": "رياضة",
-    "servers": [
-      {
-        "label": "HD",
-        "url": "http://edge01.cdn.omxx.net/live/ar/sa/admn/abu_dhabi_sports_2_hd/tracks-v1a1/mono.ts.m3u8"
-      }
-    ]
-  },
-  {
     "id": "57",
     "name": "Alrabiaa Sports 1",
     "logo": "",
@@ -532,6 +520,18 @@
       {
         "label": "HD",
         "url": "http://edge01.cdn.omxx.net/live/ar/iq/unit/alrabiaa_sport_1/tracks-v1/index.fmp4.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "56",
+    "name": "AD Sports 2",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Abu_Dhabi_Sports_logo_2023.svg/1280px-Abu_Dhabi_Sports_logo_2023.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "category": "رياضة",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://edge01.cdn.omxx.net/live/ar/sa/admn/abu_dhabi_sports_2_hd/tracks-v1a1/mono.ts.m3u8"
       }
     ]
   }
