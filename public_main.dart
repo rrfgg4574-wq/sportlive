@@ -6,6 +6,9 @@ import 'package:flutter_svg/flutter_svg.dart';
 import 'package:http/http.dart' as http;
 import 'package:media_kit/media_kit.dart';
 import 'package:media_kit_video/media_kit_video.dart';
+import 'package:url_launcher/url_launcher.dart';
+
+const String kTelegramUrl = 'https://t.me/SportLive29';
 
 /// يعرض الشعار حسب نوعه: SVG أو PNG (أو أي صورة ثانية).
 Widget buildLogoImage(String url, BoxFit fit, Widget fallback) {
@@ -589,6 +592,21 @@ class _HomeScreenState extends State<HomeScreen> {
     );
   }
 
+  Future<void> _openTelegram() async {
+    try {
+      await launchUrl(
+        Uri.parse(kTelegramUrl),
+        mode: LaunchMode.externalApplication,
+      );
+    } catch (_) {
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          const SnackBar(content: Text('تعذر فتح التيليغرام')),
+        );
+      }
+    }
+  }
+
   Widget _header() {
     return Padding(
       padding: const EdgeInsets.fromLTRB(16, 12, 16, 4),
@@ -609,6 +627,12 @@ class _HomeScreenState extends State<HomeScreen> {
           const Text(
             'Sport Live',
             style: TextStyle(fontSize: 24, fontWeight: FontWeight.w800),
+          ),
+          const Spacer(),
+          IconButton(
+            tooltip: 'قناتنا على التيليغرام',
+            onPressed: _openTelegram,
+            icon: const Icon(Icons.send_rounded, color: Color(0xFF9B5CFF)),
           ),
         ],
       ),
@@ -796,7 +820,7 @@ class _PlayerScreenState extends State<PlayerScreen> {
   String? _error;
   int _selected = 0;
   int _token = 0;
-  bool _fill = true;
+  bool _fill = false;
   bool _showUi = true;
   bool _muted = false;
 
@@ -900,7 +924,7 @@ class _PlayerScreenState extends State<PlayerScreen> {
     return Video(
       controller: vc,
       controls: NoVideoControls,
-      fit: _fill ? BoxFit.cover : BoxFit.contain,
+      fit: _fill ? BoxFit.fill : BoxFit.contain,
     );
   }
 
