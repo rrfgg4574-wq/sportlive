@@ -288,10 +288,6 @@
       {
         "label": "HD",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_1/tracks-v1a1/mono.ts.m3u8"
-      },
-      {
-        "label": "SD",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_1/tracks-v1a1/mono.ts.m3u8"
       }
     ]
   },
