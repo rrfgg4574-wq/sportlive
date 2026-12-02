@@ -80,22 +80,6 @@
     ]
   },
   {
-    "id": "18",
-    "name": "beIN Sports 7",
-    "logo": "",
-    "category": "beIN Sports",
-    "servers": [
-      {
-        "label": "HD",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/tracks-v1a1/mono.ts.m3u8"
-      },
-      {
-        "label": "SD",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_hd/tracks-v1a1/mono.ts.m3u8"
-      }
-    ]
-  },
-  {
     "id": "25",
     "name": "beIN Sports 4",
     "logo": "",
@@ -108,6 +92,22 @@
       {
         "label": "SD",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_hd/tracks-v1a1/mono.ts.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "18",
+    "name": "beIN Sports 7",
+    "logo": "",
+    "category": "beIN Sports",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/tracks-v1a1/mono.ts.m3u8"
+      },
+      {
+        "label": "SD",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_hd/tracks-v1a1/mono.ts.m3u8"
       }
     ]
   },
