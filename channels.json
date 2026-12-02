@@ -1,17 +1,5 @@
 [
   {
-    "id": "6",
-    "name": "BEIN TOD 3",
-    "logo": "",
-    "category": "BEIN TOD",
-    "servers": [
-      {
-        "label": "HD",
-        "url": "http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1744951&extension=ts"
-      }
-    ]
-  },
-  {
     "id": "16",
     "name": "beIN Sports 4",
     "logo": "",
