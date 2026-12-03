@@ -582,5 +582,17 @@
         "url": "https://zoo13.zoompickle.shop/tlatash/jikyndmzgswm/index.html"
       }
     ]
+  },
+  {
+    "id": "62",
+    "name": "Sharjah Sports 2",
+    "logo": "https://i.imgur.com/CsEElsJ.png",
+    "category": "Arab Sports",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://streaming.icdn365.net/live/ar/ae/sharjah/sharjah_sport2/tracks-v1a1/mono.ts.m3u8"
+      }
+    ]
   }
 ]
