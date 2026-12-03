@@ -534,5 +534,17 @@
         "url": "http://edge01.cdn.omxx.net/live/ar/iq/unit/alrabiaa_sport_1/tracks-v1/index.fmp4.m3u8"
       }
     ]
+  },
+  {
+    "id": "58",
+    "name": "Alwan Sports 1",
+    "logo": "",
+    "category": "Alwan",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "https://zoo13.zoompickle.shop/tlatash/jikyndmzgswm/index.html"
+      }
+    ]
   }
 ]
