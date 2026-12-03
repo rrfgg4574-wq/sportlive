@@ -560,18 +560,6 @@
     ]
   },
   {
-    "id": "58",
-    "name": "Alwan Sports 1",
-    "logo": "https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png",
-    "category": "Alwan",
-    "servers": [
-      {
-        "label": "HD",
-        "url": "https://zoo13.zoompickle.shop/tlatash/jikyndmzgswm/index.html"
-      }
-    ]
-  },
-  {
     "id": "61",
     "name": "Sharjah Sports 1",
     "logo": "https://i.imgur.com/CsEElsJ.png",
@@ -580,6 +568,18 @@
       {
         "label": "HD",
         "url": "http://streaming.icdn365.net/live/ar/ae/sharjah/sharjah_sport/tracks-v1a1/mono.ts.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "58",
+    "name": "Alwan Sports 1",
+    "logo": "https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png",
+    "category": "Alwan",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "https://zoo13.zoompickle.shop/tlatash/jikyndmzgswm/index.html"
       }
     ]
   }
