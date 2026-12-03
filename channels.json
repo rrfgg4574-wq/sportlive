@@ -524,18 +524,6 @@
     ]
   },
   {
-    "id": "57",
-    "name": "Alrabiaa Sports 1",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/7/76/%D8%B4%D8%B9%D8%A7%D8%B1_%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%D8%A9_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9.svg?utm_source=ar.wikipedia.org&utm_campaign=index&utm_content=original",
-    "category": "Arab Sports",
-    "servers": [
-      {
-        "label": "HD",
-        "url": "http://edge01.cdn.omxx.net/live/ar/iq/unit/alrabiaa_sport_1/tracks-v1/index.fmp4.m3u8"
-      }
-    ]
-  },
-  {
     "id": "60",
     "name": "Iraqi Sports",
     "logo": "",
@@ -544,6 +532,18 @@
       {
         "label": "HD",
         "url": "http://streaming.icdn365.net/live/ar/iq/unit/iraqia_sport_hd/tracks-v1a1/mono.ts.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "57",
+    "name": "Alrabiaa Sports 1",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/7/76/%D8%B4%D8%B9%D8%A7%D8%B1_%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%D8%A9_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9.svg?utm_source=ar.wikipedia.org&utm_campaign=index&utm_content=original",
+    "category": "Arab Sports",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://edge01.cdn.omxx.net/live/ar/iq/unit/alrabiaa_sport_1/tracks-v1/index.fmp4.m3u8"
       }
     ]
   },
