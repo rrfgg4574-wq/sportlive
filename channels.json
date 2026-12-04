@@ -666,5 +666,17 @@
         "url": "https://zoo13.zoompickle.shop/tlatash/jikyndmzgswm/index.html"
       }
     ]
+  },
+  {
+    "id": "69",
+    "name": "Bahrain Sports 2",
+    "logo": "https://s3.eu-west-1.amazonaws.com//bahrainlive/Channel/63685424000079685751979f5d-e86c-4a27-a41e-935f13852840.png",
+    "category": "Arab Sports",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://streaming.icdn365.net/live/ar/bh/xx/bahrain_sport_2/tracks-v1a1/mono.ts.m3u8"
+      }
+    ]
   }
 ]
