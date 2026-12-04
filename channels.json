@@ -630,5 +630,17 @@
         "url": "https://zoo13.zoompickle.shop/tlatash/jikyndmzgswm/index.html"
       }
     ]
+  },
+  {
+    "id": "66",
+    "name": "Ksa Sports 2",
+    "logo": "https://i.imgur.com/v8ULLqg.png",
+    "category": "رياضة",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://streaming.icdn365.net/live/ar/sa/xx/ksa_sports_2/tracks-v1a1/mono.ts.m3u8"
+      }
+    ]
   }
 ]
