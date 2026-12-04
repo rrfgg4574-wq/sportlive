@@ -678,17 +678,5 @@
         "url": "https://zoo13.zoompickle.shop/tlatash/jikyndmzgswm/index.html"
       }
     ]
-  },
-  {
-    "id": "70",
-    "name": "Kuwait Sports",
-    "logo": "https://pbs.twimg.com/profile_images/1738317754334113792/f-LgMrwZ_400x400.svg",
-    "category": "Arab Sports",
-    "servers": [
-      {
-        "label": "HD",
-        "url": "http://streaming.icdn365.net/live/ar/kw/unit/kuwait_sport/tracks-a1/mono.ts.m3u8"
-      }
-    ]
   }
 ]
