@@ -594,5 +594,17 @@
         "url": "https://zoo13.zoompickle.shop/tlatash/jikyndmzgswm/index.html"
       }
     ]
+  },
+  {
+    "id": "63",
+    "name": "Dubai Sports 1",
+    "logo": "https://i.imgur.com/Poxw8lG.png",
+    "category": "Arab Sports",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://streaming.icdn365.net/live/ar/ae/unit/dubai_sport_1_hd/tracks-v1a1/mono.ts.m3u8"
+      }
+    ]
   }
 ]
