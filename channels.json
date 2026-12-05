@@ -656,18 +656,6 @@
     ]
   },
   {
-    "id": "69",
-    "name": "Bahrain Sports 2",
-    "logo": "https://s3.eu-west-1.amazonaws.com//bahrainlive/Channel/63685424000079685751979f5d-e86c-4a27-a41e-935f13852840.png",
-    "category": "Arab Sports",
-    "servers": [
-      {
-        "label": "HD",
-        "url": "http://streaming.icdn365.net/live/ar/bh/xx/bahrain_sport_2/tracks-v1a1/mono.ts.m3u8"
-      }
-    ]
-  },
-  {
     "id": "58",
     "name": "Alwan Sports 1",
     "logo": "https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png",
@@ -680,6 +668,18 @@
       {
         "label": "SD",
         "url": "https://redperch.space/dramacardinalv2.php?id=alwan1"
+      }
+    ]
+  },
+  {
+    "id": "69",
+    "name": "Bahrain Sports 2",
+    "logo": "https://s3.eu-west-1.amazonaws.com//bahrainlive/Channel/63685424000079685751979f5d-e86c-4a27-a41e-935f13852840.png",
+    "category": "Arab Sports",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://streaming.icdn365.net/live/ar/bh/xx/bahrain_sport_2/tracks-v1a1/mono.ts.m3u8"
       }
     ]
   }
