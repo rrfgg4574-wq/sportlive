@@ -716,18 +716,6 @@
     ]
   },
   {
-    "id": "79",
-    "name": "Duhok Sports",
-    "logo": "https://duhoktv.net/wp-content/uploads/2021/01/M00074.png.png",
-    "category": "Kurdish Sport",
-    "servers": [
-      {
-        "label": "HD",
-        "url": "http://streaming.icdn365.net/live/ku/ku/unit/duhok_sport/tracks-v1/index.fmp4.m3u8"
-      }
-    ]
-  },
-  {
     "id": "81",
     "name": "Sahhid Sports 1",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Mbc_Shahid.svg/960px-Mbc_Shahid.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -736,6 +724,18 @@
       {
         "label": "HD",
         "url": "http://streaming.icdn365.net/live/ar/sa/shahid/mbc_sports_shahid_1/tracks-v1a1/mono.ts.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "79",
+    "name": "Duhok Sports",
+    "logo": "https://duhoktv.net/wp-content/uploads/2021/01/M00074.png.png",
+    "category": "Kurdish Sport",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://streaming.icdn365.net/live/ku/ku/unit/duhok_sport/tracks-v1/index.fmp4.m3u8"
       }
     ]
   },
