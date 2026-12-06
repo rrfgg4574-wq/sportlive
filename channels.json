@@ -668,18 +668,6 @@
     ]
   },
   {
-    "id": "58",
-    "name": "Alwan Sports 1",
-    "logo": "https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png",
-    "category": "Alwan",
-    "servers": [
-      {
-        "label": "SD",
-        "url": "https://blcco.linkip.org/live/3461_.m3u8"
-      }
-    ]
-  },
-  {
     "id": "70",
     "name": "AVA Sports",
     "logo": "",
