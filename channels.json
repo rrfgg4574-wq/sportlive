@@ -740,18 +740,6 @@
     ]
   },
   {
-    "id": "76",
-    "name": "Falcone Sports 2",
-    "logo": "",
-    "category": "Kurdish Sport",
-    "servers": [
-      {
-        "label": "HD",
-        "url": "http://streaming.icdn365.net/live/ku/ku/unit/falcone_2/tracks-v1/index.fmp4.m3u8"
-      }
-    ]
-  },
-  {
     "id": "77",
     "name": "Aro Sports",
     "logo": "",
@@ -760,6 +748,18 @@
       {
         "label": "HD",
         "url": "http://streaming.icdn365.net/live/ku/ku/unit/aro_sport/tracks-v1a1/mono.ts.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "76",
+    "name": "Falcone Sports 2",
+    "logo": "",
+    "category": "Kurdish Sport",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://streaming.icdn365.net/live/ku/ku/unit/falcone_2/tracks-v1/index.fmp4.m3u8"
       }
     ]
   },
