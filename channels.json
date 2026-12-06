@@ -786,5 +786,17 @@
         "url": "http://streaming.icdn365.net/live/ku/ku/unit/delal_sport/tracks-a1/index.fmp4.m3u8"
       }
     ]
+  },
+  {
+    "id": "79",
+    "name": "Duhok Sports",
+    "logo": "",
+    "category": "Kurdish Sport",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://streaming.icdn365.net/live/ku/ku/unit/duhok_sport/tracks-v1/index.fmp4.m3u8"
+      }
+    ]
   }
 ]
