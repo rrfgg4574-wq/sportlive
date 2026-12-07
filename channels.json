@@ -726,5 +726,17 @@
         "url": "http://edge02.cdn.omxx.net/live/ar/sa/shahid/mbc_sports_shahid_5/index.m3u8"
       }
     ]
+  },
+  {
+    "id": "86",
+    "name": "Shahid Sports 6",
+    "logo": "",
+    "category": "Mbc Shahid Sports",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://edge02.cdn.omxx.net/live/ar/sa/shahid/mbc_sports_shahid_6/index.m3u8"
+      }
+    ]
   }
 ]
