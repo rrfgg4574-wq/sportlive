@@ -812,18 +812,6 @@
     ]
   },
   {
-    "id": "93",
-    "name": "Nrt Sports",
-    "logo": "https://mixmedia.tv/wp-content/uploads/2022/08/nrt-sport.png",
-    "category": "Kurdish Sport",
-    "servers": [
-      {
-        "label": "HD",
-        "url": "http://edge02.cdn.omxx.net/live/ku/ku/unit/nrt_sport/index.m3u8"
-      }
-    ]
-  },
-  {
     "id": "99",
     "name": "beIN 4k",
     "logo": "https://i.imgur.com/TTxh9tZ.png",
@@ -832,6 +820,18 @@
       {
         "label": "HD",
         "url": "http://cf-dana.com:8080/live/Omar9373/383613845673/275107.ts"
+      }
+    ]
+  },
+  {
+    "id": "93",
+    "name": "Nrt Sports",
+    "logo": "https://mixmedia.tv/wp-content/uploads/2022/08/nrt-sport.png",
+    "category": "Kurdish Sport",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://edge02.cdn.omxx.net/live/ku/ku/unit/nrt_sport/index.m3u8"
       }
     ]
   },
