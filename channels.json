@@ -807,7 +807,7 @@
     "servers": [
       {
         "label": "HD",
-        "url": "http://edge02.cdn.omxx.net/live/ku/ku/unit/Ava_Sport2/index.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/ku/ku/unit/Ava_Sport_2/index.m3u8"
       }
     ]
   },
