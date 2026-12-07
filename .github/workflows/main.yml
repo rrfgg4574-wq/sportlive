@@ -54,8 +54,6 @@ jobs:
         run: |
           mkdir -p lib assets
           sed -i -E 's/(applicationId[ =]+")com\.example\.sports_tv"/\1com.rrfgg.sportlive"/' android/app/build.gradle*
-          sed -i 's|</application>|<meta-data android:name="com.google.android.gms.ads.APPLICATION_ID" android:value="ca-app-pub-7349111797702073~9821201923"/></application>|' android/app/src/main/AndroidManifest.xml
-          sed -i 's/flutter\.minSdkVersion/23/' android/app/build.gradle*
           cp public_main.dart lib/main.dart
           cp channels.json assets/channels.json
           flutter pub get
