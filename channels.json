@@ -776,18 +776,6 @@
     ]
   },
   {
-    "id": "90",
-    "name": "Shahid Sports 10",
-    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Mbc_Shahid.svg/960px-Mbc_Shahid.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "category": "Mbc Shahid Sports",
-    "servers": [
-      {
-        "label": "HD",
-        "url": "http://edge02.cdn.omxx.net/live/ar/sa/shahid/mbc_sports_shahid_10/index.m3u8"
-      }
-    ]
-  },
-  {
     "id": "99",
     "name": "beIN 4k",
     "logo": "https://i.imgur.com/TTxh9tZ.png",
@@ -796,6 +784,18 @@
       {
         "label": "HD",
         "url": "http://cf-dana.com:8080/live/Omar9373/383613845673/275107.ts"
+      }
+    ]
+  },
+  {
+    "id": "90",
+    "name": "Shahid Sports 10",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Mbc_Shahid.svg/960px-Mbc_Shahid.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "category": "Mbc Shahid Sports",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://edge02.cdn.omxx.net/live/ar/sa/shahid/mbc_sports_shahid_10/index.m3u8"
       }
     ]
   },
