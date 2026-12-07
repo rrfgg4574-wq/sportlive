@@ -872,18 +872,6 @@
     ]
   },
   {
-    "id": "98",
-    "name": "Astera Sports 2",
-    "logo": "",
-    "category": "Kurdish Sport",
-    "servers": [
-      {
-        "label": "HD",
-        "url": "http://edge02.cdn.omxx.net/live/ku/ku/unit/astera_sport2/index.m3u8"
-      }
-    ]
-  },
-  {
     "id": "99",
     "name": "beIN 4k",
     "logo": "https://i.imgur.com/TTxh9tZ.png",
@@ -892,6 +880,18 @@
       {
         "label": "HD",
         "url": "http://cf-dana.com:8080/live/Omar9373/383613845673/275107.ts"
+      }
+    ]
+  },
+  {
+    "id": "98",
+    "name": "Astera Sports 2",
+    "logo": "",
+    "category": "Kurdish Sport",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://edge02.cdn.omxx.net/live/ku/ku/unit/astera_sport2/index.m3u8"
       }
     ]
   }
