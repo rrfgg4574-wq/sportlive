@@ -704,18 +704,6 @@
     ]
   },
   {
-    "id": "72",
-    "name": "Aso Sports",
-    "logo": "https://yt3.googleusercontent.com/ytc/AIdro_nzkCaOSiDe7WMFbAYfqWnNCBQeaSdMwsDMG894II2k9s8=s900-c-k-c0x00ffffff-no-rj.png",
-    "category": "Kurdish Sport",
-    "servers": [
-      {
-        "label": "HD",
-        "url": "http://streaming.icdn365.net/live/ku/ku/unit/aso_sport/tracks-a1/index.fmp4.m3u8"
-      }
-    ]
-  },
-  {
     "id": "78",
     "name": "Delal Sports",
     "logo": "",
