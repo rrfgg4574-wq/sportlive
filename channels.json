@@ -870,5 +870,17 @@
         "url": "http://edge02.cdn.omxx.net/live/ku/ku/unit/astera_sport/index.m3u8"
       }
     ]
+  },
+  {
+    "id": "98",
+    "name": "Astera Sports 2",
+    "logo": "",
+    "category": "Kurdish Sport",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://edge02.cdn.omxx.net/live/ku/ku/unit/astera_sport2/index.m3u8"
+      }
+    ]
   }
 ]
