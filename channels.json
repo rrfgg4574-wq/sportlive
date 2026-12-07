@@ -800,18 +800,6 @@
     ]
   },
   {
-    "id": "92",
-    "name": "Ava Sports 2",
-    "logo": "https://i.imgur.com/fRwo8CW.png",
-    "category": "Kurdish Sport",
-    "servers": [
-      {
-        "label": "HD",
-        "url": "http://edge01.cdn.omxx.net/live/ku/ku/unit/ava_sport_2/index.m3u8"
-      }
-    ]
-  },
-  {
     "id": "91",
     "name": "Ava Sports",
     "logo": "https://i.imgur.com/twW4eF1.png",
@@ -820,6 +808,18 @@
       {
         "label": "HD",
         "url": "http://edge02.cdn.omxx.net/live/ku/ku/unit/Ava_Sport/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "92",
+    "name": "Ava Sports 2",
+    "logo": "https://i.imgur.com/fRwo8CW.png",
+    "category": "Kurdish Sport",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://edge01.cdn.omxx.net/live/ku/ku/unit/ava_sport_2/index.m3u8"
       }
     ]
   },
