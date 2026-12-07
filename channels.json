@@ -352,18 +352,6 @@
     ]
   },
   {
-    "id": "43",
-    "name": "Alkass 7",
-    "logo": "https://www.cne-eg.com/uploads/logos/20183143242530.png?utm_source=chatgpt.com",
-    "category": "Arab Sports",
-    "servers": [
-      {
-        "label": "HD",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_7/tracks-v1a1/mono.ts.m3u8"
-      }
-    ]
-  },
-  {
     "id": "99",
     "name": "beIN 4k",
     "logo": "https://i.imgur.com/TTxh9tZ.png",
@@ -372,6 +360,18 @@
       {
         "label": "HD",
         "url": "http://cf-dana.com:8080/live/Omar9373/383613845673/275107.ts"
+      }
+    ]
+  },
+  {
+    "id": "43",
+    "name": "Alkass 7",
+    "logo": "https://www.cne-eg.com/uploads/logos/20183143242530.png?utm_source=chatgpt.com",
+    "category": "Arab Sports",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_7/tracks-v1a1/mono.ts.m3u8"
       }
     ]
   },
