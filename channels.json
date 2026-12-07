@@ -536,18 +536,6 @@
     ]
   },
   {
-    "id": "55",
-    "name": "AD Sports 1",
-    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Abu_Dhabi_Sports_logo_2023.svg/1280px-Abu_Dhabi_Sports_logo_2023.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
-    "category": "Arab Sports",
-    "servers": [
-      {
-        "label": "HD",
-        "url": "http://edge01.cdn.omxx.net/live/ar/sa/admn/abu_dhabi_sports_1_hd/tracks-v1a1/mono.ts.m3u8"
-      }
-    ]
-  },
-  {
     "id": "99",
     "name": "beIN 4k",
     "logo": "https://i.imgur.com/TTxh9tZ.png",
@@ -556,6 +544,18 @@
       {
         "label": "HD",
         "url": "http://cf-dana.com:8080/live/Omar9373/383613845673/275107.ts"
+      }
+    ]
+  },
+  {
+    "id": "55",
+    "name": "AD Sports 1",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Abu_Dhabi_Sports_logo_2023.svg/1280px-Abu_Dhabi_Sports_logo_2023.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "category": "Arab Sports",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://edge01.cdn.omxx.net/live/ar/sa/admn/abu_dhabi_sports_1_hd/tracks-v1a1/mono.ts.m3u8"
       }
     ]
   },
