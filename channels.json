@@ -764,18 +764,6 @@
     ]
   },
   {
-    "id": "74",
-    "name": "Astera Sports 2",
-    "logo": "",
-    "category": "Kurdish Sport",
-    "servers": [
-      {
-        "label": "HD",
-        "url": "http://streaming.icdn365.net/live/ku/ku/unit/astera_sport_2/tracks-v1a1/mono.ts.m3u8"
-      }
-    ]
-  },
-  {
     "id": "82",
     "name": "Shahid Sports 2",
     "logo": "",
@@ -784,6 +772,18 @@
       {
         "label": "HD",
         "url": "http://edge02.cdn.omxx.net/live/ar/sa/shahid/mbc_sports_shahid_2/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "74",
+    "name": "Astera Sports 2",
+    "logo": "",
+    "category": "Kurdish Sport",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://streaming.icdn365.net/live/ku/ku/unit/astera_sport_2/tracks-v1a1/mono.ts.m3u8"
       }
     ]
   },
