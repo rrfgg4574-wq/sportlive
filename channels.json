@@ -452,18 +452,6 @@
     ]
   },
   {
-    "id": "54",
-    "name": "Starzplay 2",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/6/6a/STARZPLAY_png.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
-    "category": "Arab Sports",
-    "servers": [
-      {
-        "label": "HD",
-        "url": "http://edge01.cdn.omxx.net/live/ar/sa/unit/starzplay_sport_2/tracks-v1a1/mono.ts.m3u8"
-      }
-    ]
-  },
-  {
     "id": "99",
     "name": "beIN 4k",
     "logo": "https://i.imgur.com/TTxh9tZ.png",
@@ -472,6 +460,18 @@
       {
         "label": "HD",
         "url": "http://cf-dana.com:8080/live/Omar9373/383613845673/275107.ts"
+      }
+    ]
+  },
+  {
+    "id": "54",
+    "name": "Starzplay 2",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/6/6a/STARZPLAY_png.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "category": "Arab Sports",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://edge01.cdn.omxx.net/live/ar/sa/unit/starzplay_sport_2/tracks-v1a1/mono.ts.m3u8"
       }
     ]
   },
