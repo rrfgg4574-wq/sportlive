@@ -822,5 +822,17 @@
         "url": "http://edge02.cdn.omxx.net/live/ku/ku/unit/nrt_sport/index.m3u8"
       }
     ]
+  },
+  {
+    "id": "94",
+    "name": "Duhok Sports",
+    "logo": "",
+    "category": "Kurdish Sport",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://edge02.cdn.omxx.net/live/ku/ku/unit/duhok_sport/index.m3u8"
+      }
+    ]
   }
 ]
