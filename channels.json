@@ -834,5 +834,17 @@
         "url": "http://edge02.cdn.omxx.net/live/ku/ku/unit/duhok_sport/index.m3u8"
       }
     ]
+  },
+  {
+    "id": "95",
+    "name": "Falcone Sports 1",
+    "logo": "",
+    "category": "Kurdish Sport",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://edge02.cdn.omxx.net/live/ku/ku/unit/falcone_1/index.m3u8"
+      }
+    ]
   }
 ]
