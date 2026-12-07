@@ -800,18 +800,6 @@
     ]
   },
   {
-    "id": "78",
-    "name": "Delal Sports",
-    "logo": "",
-    "category": "Kurdish Sport",
-    "servers": [
-      {
-        "label": "HD",
-        "url": "http://streaming.icdn365.net/live/ku/ku/unit/delal_sport/tracks-a1/index.fmp4.m3u8"
-      }
-    ]
-  },
-  {
     "id": "82",
     "name": "Shahid Sports 2",
     "logo": "",
@@ -820,6 +808,18 @@
       {
         "label": "HD",
         "url": "http://edge02.cdn.omxx.net/live/ar/sa/shahid/mbc_sports_shahid_2/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "78",
+    "name": "Delal Sports",
+    "logo": "",
+    "category": "Kurdish Sport",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://streaming.icdn365.net/live/ku/ku/unit/delal_sport/tracks-a1/index.fmp4.m3u8"
       }
     ]
   }
