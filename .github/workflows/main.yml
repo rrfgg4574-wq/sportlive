@@ -50,11 +50,6 @@ jobs:
       - name: Set public app name
         run: sed -i 's|android:label="[^"]*"|android:label="Sport Live"|' android/app/src/main/AndroidManifest.xml
 
-      - name: AdMob app id and minimum SDK
-        run: |
-          sed -i 's|</application>|<meta-data android:name="com.google.android.gms.ads.APPLICATION_ID" android:value="ca-app-pub-7349111797702073~9821201923"/></application>|' android/app/src/main/AndroidManifest.xml
-          sed -i 's/flutter\.minSdkVersion/23/' android/app/build.gradle*
-
       - name: Skip buggy lint check for plugins
         run: |
           if [ -f android/build.gradle.kts ]; then
