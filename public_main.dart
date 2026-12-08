@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_svg/flutter_svg.dart';
+import 'package:google_mobile_ads/google_mobile_ads.dart';
 import 'package:http/http.dart' as http;
 import 'package:media_kit/media_kit.dart';
 import 'package:media_kit_video/media_kit_video.dart';
@@ -54,7 +55,15 @@ Color colorFor(String id) => kPalette[id.hashCode.abs() % kPalette.length];
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
   MediaKit.ensureInitialized();
+  _initAds();
   runApp(const NabdLiveApp());
+}
+
+/// تهيئة الإعلانات بالخلفية. إذا فشلت ما يوقف التطبيق.
+Future<void> _initAds() async {
+  try {
+    await MobileAds.instance.initialize();
+  } catch (_) {}
 }
 
 // ---------------------------------------------------------------- الموديلات
@@ -172,6 +181,66 @@ Future<List<MatchItem>> fetchMatches() async {
 }
 
 // ---------------------------------------------------------------- عناصر العرض
+
+/// شريط إعلان بانر أسفل الشاشة الرئيسية. ما يظهر إلا بعد ما يتحمل الإعلان.
+class BannerAdWidget extends StatefulWidget {
+  const BannerAdWidget({super.key});
+
+  @override
+  State<BannerAdWidget> createState() => _BannerAdWidgetState();
+}
+
+class _BannerAdWidgetState extends State<BannerAdWidget> {
+  // وحدة تجريبية من جوجل. نبدلها بوحدتك الحقيقية بعد ما نتأكد إن التطبيق ما يسكر.
+  static const String _adUnitId = 'ca-app-pub-3940256099942544/6300978111';
+  BannerAd? _ad;
+  bool _loaded = false;
+
+  @override
+  void initState() {
+    super.initState();
+    try {
+      _ad = BannerAd(
+        adUnitId: _adUnitId,
+        size: AdSize.banner,
+        request: const AdRequest(),
+        listener: BannerAdListener(
+          onAdLoaded: (_) {
+            if (mounted) setState(() => _loaded = true);
+          },
+          onAdFailedToLoad: (ad, _) {
+            ad.dispose();
+            if (mounted) {
+              setState(() {
+                _ad = null;
+                _loaded = false;
+              });
+            }
+          },
+        ),
+      )..load();
+    } catch (_) {
+      _ad = null;
+    }
+  }
+
+  @override
+  void dispose() {
+    _ad?.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final ad = _ad;
+    if (!_loaded || ad == null) return const SizedBox.shrink();
+    return SizedBox(
+      width: ad.size.width.toDouble(),
+      height: ad.size.height.toDouble(),
+      child: AdWidget(ad: ad),
+    );
+  }
+}
 
 /// شعار القناة. يُحفظ داخل الذاكرة بعد أول تحميل، فما يختفي أثناء التمرير.
 class ChannelLogo extends StatefulWidget {
@@ -386,7 +455,11 @@ class _HomeScreenState extends State<HomeScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       body: _tab == 1 ? _matchesBody() : _channelsBody(),
-      bottomNavigationBar: NavigationBar(
+      bottomNavigationBar: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          const BannerAdWidget(),
+          NavigationBar(
         backgroundColor: kCard,
         indicatorColor: const Color(0x557B2CFF),
         selectedIndex: _tab,
@@ -410,6 +483,8 @@ class _HomeScreenState extends State<HomeScreen> {
           NavigationDestination(
             icon: Icon(Icons.search),
             label: 'بحث',
+          ),
+        ],
           ),
         ],
       ),
