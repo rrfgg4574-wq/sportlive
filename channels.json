@@ -894,5 +894,17 @@
         "url": "http://edge02.cdn.omxx.net/live/ku/ku/unit/astera_sport2/index.m3u8"
       }
     ]
+  },
+  {
+    "id": "100",
+    "name": "Solo Sports 1",
+    "logo": "",
+    "category": "Solo",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "https://www.elahmad.net/app_109/oklips_1.php?id=alwan1_1"
+      }
+    ]
   }
 ]
