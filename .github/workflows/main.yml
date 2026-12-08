@@ -58,6 +58,10 @@ jobs:
             printf '\nsubprojects {\n    tasks.configureEach {\n        if (name.startsWith("lintVital")) enabled = false\n    }\n}\n' >> android/build.gradle
           fi
 
+      - name: AdMob app id in manifest
+        run: |
+          sed -i 's|</application>|<meta-data android:name="com.google.android.gms.ads.APPLICATION_ID" android:value="ca-app-pub-7349111797702073~9821201923"/></application>|' android/app/src/main/AndroidManifest.xml
+
       - name: Build public APK
         run: |
           mkdir -p lib assets
