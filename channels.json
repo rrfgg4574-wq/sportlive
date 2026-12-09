@@ -894,5 +894,17 @@
         "url": "http://edge02.cdn.omxx.net/live/ku/ku/unit/astera_sport2/index.m3u8"
       }
     ]
+  },
+  {
+    "id": "100",
+    "name": "تود",
+    "logo": "",
+    "category": "رياضة",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "https://mejarhosting.store/hdntl=exp=1796849982~acl=%2Fr2s%2Fe1e356d36f69a71585e0ed22%2F*~id=e231e8a0-3687-4fb5-9ec2-f0fcc94ebe44~data=hdntl,aXA9MTY5LjIyNC45MS4xLGNjPUlRLGF1ZD1mcmVlLHVpZD11NzA4LG1heD0xLGRldj1lZjA1NmU3YWZhMGIsdWE9NWM4N2NiMWIwNjMyLHBrZz11ZnJlZSxjaWQ9MQ~hmac=e785aa9ceb6929d75b8dfedf4dc80a2ffd0f6b9b405e6e415294827ac1568157/r2s/e1e356d36f69a71585e0ed22/master.m3u8"
+      }
+    ]
   }
 ]
