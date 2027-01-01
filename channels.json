@@ -1,21 +1,5 @@
 [
   {
-    "id": "23",
-    "name": "beIN Sports 2",
-    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/BeIN_Sports_2_logo.svg/960px-BeIN_Sports_2_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
-    "category": "beIN Sports",
-    "servers": [
-      {
-        "label": "HD",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/tracks-v1a1/mono.ts.m3u8"
-      },
-      {
-        "label": "SD",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_hd/tracks-v1a1/mono.ts.m3u8"
-      }
-    ]
-  },
-  {
     "id": "22",
     "name": "beIN Sports 1",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/BeIN_Sports_1_logo.svg/960px-BeIN_Sports_1_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
@@ -28,6 +12,22 @@
       {
         "label": "SD",
         "url": "https://one-iraq.ffkyyr.workers.dev/live/u/p/6727.m3u8?token=eyJtb2RlIjoiY29kZSIsImlkIjoiUTEiLCJtYWMiOiJkZTplNjo5YzoxNzo0YTo0ZSIsImRldmljZUtleSI6IjIyMzgwMCIsInNlcnZlcklkIjoiZGlyZWN0IiwicyI6IjJpUldxb29XN0ZxM2hEZ0ouM2pQT0FHWGdVb1BhZ2J4M2lTRVVSclZkT0lYMGUreEJqUi8xeHVBZDR0bHV6YUVPaGExbVVjYlpSYy8zUjl1RUkweUJwR0UwMVo2aW5RalhudHljN21IOVhQVU1pZ2ZmaGJ5eHB5ODZ2STJsRDhLZEM2dz0iLCJleHAiOjE4MDA4MTQ4NjMwMDB9.bc0f9f7f0546491c64f6c67ba1654b184fbdb170d5041689bf7cfb23fc788339"
+      }
+    ]
+  },
+  {
+    "id": "23",
+    "name": "beIN Sports 2",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/BeIN_Sports_2_logo.svg/960px-BeIN_Sports_2_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "category": "beIN Sports",
+    "servers": [
+      {
+        "label": "HD",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/tracks-v1a1/mono.ts.m3u8"
+      },
+      {
+        "label": "SD",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_hd/tracks-v1a1/mono.ts.m3u8"
       }
     ]
   },
