@@ -29,6 +29,9 @@ const String kRepoName = 'sportlive';
 const String kRepoBranch = 'main';
 const String kRepoFile = 'channels.json';
 
+/// أسماء السيرفرات لكل قناة. الأزرار بالتطبيق العام تطلع بنفس الأسماء.
+const List<String> kServerLabels = ['HD', 'SD', 'سيرفر 3', 'سيرفر 4', 'سيرفر 5'];
+
 const Color kRed = Color(0xFFE53935);
 const Color kGold = Color(0xFFF5B700);
 const Color kBg = Color(0xFF0B0B0F);
@@ -529,8 +532,7 @@ class ChannelEditor extends StatefulWidget {
 
 class _ChannelEditorState extends State<ChannelEditor> {
   late final TextEditingController _name;
-  late final TextEditingController _hd;
-  late final TextEditingController _sd;
+  late final List<TextEditingController> _urls;
   late final TextEditingController _logo;
   late final TextEditingController _category;
   String? _message;
@@ -540,8 +542,10 @@ class _ChannelEditorState extends State<ChannelEditor> {
     super.initState();
     final old = widget.existing;
     _name = TextEditingController(text: old?.name ?? '');
-    _hd = TextEditingController(text: old?.serverUrl('HD') ?? '');
-    _sd = TextEditingController(text: old?.serverUrl('SD') ?? '');
+    _urls = [
+      for (final label in kServerLabels)
+        TextEditingController(text: old?.serverUrl(label) ?? ''),
+    ];
     _logo = TextEditingController(text: old?.logo ?? '');
     _category = TextEditingController(text: old?.category ?? 'رياضة');
   }
@@ -549,8 +553,9 @@ class _ChannelEditorState extends State<ChannelEditor> {
   @override
   void dispose() {
     _name.dispose();
-    _hd.dispose();
-    _sd.dispose();
+    for (final c in _urls) {
+      c.dispose();
+    }
     _logo.dispose();
     _category.dispose();
     super.dispose();
@@ -563,8 +568,7 @@ class _ChannelEditorState extends State<ChannelEditor> {
 
   void _submit() {
     final name = _name.text.trim();
-    final hd = _hd.text.trim();
-    final sd = _sd.text.trim();
+    final urls = [for (final c in _urls) c.text.trim()];
     final logo = _logo.text.trim();
     final category = _category.text.trim();
 
@@ -572,8 +576,8 @@ class _ChannelEditorState extends State<ChannelEditor> {
       setState(() => _message = 'اكتب اسم القناة');
       return;
     }
-    if (hd.isEmpty && sd.isEmpty) {
-      setState(() => _message = 'لازم رابط HD أو SD على الأقل');
+    if (urls.every((u) => u.isEmpty)) {
+      setState(() => _message = 'لازم رابط سيرفر واحد على الأقل');
       return;
     }
     if (logo.isNotEmpty && !_isLogoFile(logo)) {
@@ -589,8 +593,12 @@ class _ChannelEditorState extends State<ChannelEditor> {
         logo: logo,
         category: category.isEmpty ? 'رياضة' : category,
         servers: [
-          if (hd.isNotEmpty) StreamServer(label: 'HD', url: hd),
-          if (sd.isNotEmpty) StreamServer(label: 'SD', url: sd),
+          for (var i = 0; i < urls.length; i++)
+            if (urls[i].isNotEmpty)
+              StreamServer(label: kServerLabels[i], url: urls[i]),
+          // أي سيرفر باسم ثاني يبقى مثل ما هو
+          ...?widget.existing?.servers
+              .where((s) => !kServerLabels.contains(s.label)),
         ],
       ),
     );
@@ -609,16 +617,14 @@ class _ChannelEditorState extends State<ChannelEditor> {
               controller: _name,
               decoration: const InputDecoration(labelText: 'اسم القناة'),
             ),
-            TextField(
-              controller: _hd,
-              textDirection: TextDirection.ltr,
-              decoration: const InputDecoration(labelText: 'رابط HD (.m3u8)'),
-            ),
-            TextField(
-              controller: _sd,
-              textDirection: TextDirection.ltr,
-              decoration: const InputDecoration(labelText: 'رابط SD (.m3u8)'),
-            ),
+            for (var i = 0; i < _urls.length; i++)
+              TextField(
+                controller: _urls[i],
+                textDirection: TextDirection.ltr,
+                decoration: InputDecoration(
+                  labelText: 'رابط ${kServerLabels[i]} (.m3u8)',
+                ),
+              ),
             TextField(
               controller: _logo,
               textDirection: TextDirection.ltr,
